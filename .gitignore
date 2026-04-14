@@ -1,0 +1,39 @@
+# Experiments & Data
+logs/
+logs_seeds/
+log_test/
+run_log.txt
+checkpoints/
+results/
+
+# Environment & Dependencies
+miniconda/
+venv/
+.env
+
+# Logs & Output
+*.log
+*.out
+*.pth
+*.pth.tar
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+lib/
+bin/
+include/
+.cache/
+
+# IDEs
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# OS artifacts
+.DS_Store
+task.md
